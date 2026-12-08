@@ -209,10 +209,10 @@ function emp_disable_devices()
     db.actor:iterate_inventory(inventory_iterator, db.actor)
 
     for i = 1, #available_devices do
-        alife_process_item(available_devices[i]:section(), available_devices[i]:id(), {cond = 0})
         if fatal_error_mcm and fe_integration then
             fatal_error_mcm.break_device("electra","up_firstc_pda")
         end
+        alife_process_item(available_devices[i]:section(), available_devices[i]:id(), {cond = 0})
     end
 
 end
