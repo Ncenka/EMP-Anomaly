@@ -302,9 +302,6 @@ function emp_anomaly_update()
                 emp_wave_passed = true
                 emp_wave_pass_time = time_global()
 
-                emp_disable_hanging_lamps()
-                give_info("emp_anomaly_in_effect")
-
                 if emp_should_affect_location() then
                     emp_disable_hanging_lamps()
                     give_info("emp_anomaly_in_effect")
