@@ -57,4 +57,16 @@
     <string id="ui_mcm_emp_anomaly_fe_integration_desc">
         <text>Включает или отключает взаимодействие ЭМИ-аномалии с Fatal Error by Ncenka.</text>
     </string>
+    <string id="ui_mcm_emp_anomaly_affect_in_shelter">
+        <text>Воздействие ЭМИ на игрока в укрытии</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_in_shelter_desc">
+        <text>Если включено, ЭМИ отключает устройства игрока даже внутри безопасного укрытия.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_underground">
+        <text>Воздействие ЭМИ на подземных локациях</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_underground_desc">
+        <text>Если включено, ЭМИ воздействует на игрока и отключает лампы на подземных локациях.</text>
+    </string>
 </string_table>

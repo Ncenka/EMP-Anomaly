@@ -57,4 +57,16 @@
     <string id="ui_mcm_emp_anomaly_fe_integration_desc">
         <text>Active ou désactive l'intégration de l'anomalie IEM avec Fatal Error.</text>
     </string>
+    <string id="ui_mcm_emp_anomaly_affect_in_shelter">
+        <text>Affecter le joueur dans les abris</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_in_shelter_desc">
+        <text>Si cette option est activée, l'IEM désactive les appareils du joueur même lorsqu'il se trouve dans un abri sécurisé.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_underground">
+        <text>Affecter les zones souterraines</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_underground_desc">
+        <text>Si cette option est activée, l'IEM affecte le joueur et éteint les lampes suspendues dans les zones souterraines.</text>
+    </string>
 </string_table>

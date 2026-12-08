@@ -57,4 +57,16 @@
     <string id="ui_mcm_emp_anomaly_fe_integration_desc">
         <text>Вмикає або вимикає взаємодію ЕМІ-аномалії з Fatal Error.</text>
     </string>
+    <string id="ui_mcm_emp_anomaly_affect_in_shelter">
+        <text>Вплив ЕМІ на гравця в укритті</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_in_shelter_desc">
+        <text>Якщо ввімкнено, ЕМІ вимикає пристрої гравця навіть усередині безпечного укриття.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_underground">
+        <text>Вплив ЕМІ на підземні локації</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_affect_underground_desc">
+        <text>Якщо ввімкнено, ЕМІ впливає на гравця та вимикає лампи на підземних локаціях.</text>
+    </string>
 </string_table>
