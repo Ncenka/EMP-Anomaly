@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+    <string id="ui_mcm_menu_emp_anomaly">
+        <text>ЕМІ-аномалія</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_enabled">
+        <text>Поява ЕМІ</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_enabled_desc">
+        <text>Вмикає або вимикає появу ЕМІ-аномалії.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_min">
+        <text>Мінімальний інтервал між ЕМІ (ігрові години)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_min_desc">
+        <text>Мінімальний ігровий час до наступної появи ЕМІ.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_max">
+        <text>Максимальний інтервал між ЕМІ (ігрові години)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_max_desc">
+        <text>Максимальний ігровий час до наступної появи ЕМІ. Фактичний інтервал випадково обирається між мінімальним і максимальним значеннями.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_time_effect">
+        <text>Тривалість дії ЕМІ (сек.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_time_effect_desc">
+        <text>Визначає, як довго зберігаються ефекти впливу ЕМІ.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_min_range">
+        <text>Мінімальний радіус хвилі (м)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_min_range_desc">
+        <text>Початковий радіус поширення хвилі ЕМІ.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_max_range">
+        <text>Максимальний радіус хвилі (м)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_max_range_desc">
+        <text>Максимальна відстань, на яку поширюється хвиля ЕМІ.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_in_time">
+        <text>Час поширення хвилі (сек.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_in_time_desc">
+        <text>Час, за який хвиля ЕМІ розширюється від мінімального до максимального радіуса.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_out_time">
+        <text>Час згасання світла (сек.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_out_time_desc">
+        <text>Час, за який світло аномалії повністю згасає після досягнення хвилею максимального радіуса.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_fe_integration">
+        <text>Інтеграція з Fatal Error</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_fe_integration_desc">
+        <text>Вмикає або вимикає взаємодію ЕМІ-аномалії з Fatal Error.</text>
+    </string>
+</string_table>

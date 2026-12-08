@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<string_table>
+    <string id="ui_mcm_menu_emp_anomaly">
+        <text>Anomalie IEM</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_enabled">
+        <text>Apparition des IEM</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_enabled_desc">
+        <text>Active ou désactive l'apparition de l'anomalie IEM.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_min">
+        <text>Intervalle minimal entre deux IEM (heures de jeu)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_min_desc">
+        <text>Durée minimale en jeu avant l'apparition de la prochaine anomalie IEM.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_max">
+        <text>Intervalle maximal entre deux IEM (heures de jeu)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_max_desc">
+        <text>Durée maximale en jeu avant l'apparition de la prochaine anomalie IEM. L'intervalle réel est choisi aléatoirement entre les valeurs minimale et maximale.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_time_effect">
+        <text>Durée de l'effet IEM (s)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_time_effect_desc">
+        <text>Définit la durée pendant laquelle les effets de l'anomalie IEM restent actifs.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_min_range">
+        <text>Rayon minimal de l'onde (m)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_min_range_desc">
+        <text>Rayon initial de propagation de l'onde IEM.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_max_range">
+        <text>Rayon maximal de l'onde (m)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_max_range_desc">
+        <text>Distance maximale atteinte par l'onde IEM.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_in_time">
+        <text>Durée de propagation de l'onde (s)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_in_time_desc">
+        <text>Temps nécessaire à l'onde IEM pour passer de son rayon minimal à son rayon maximal.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_out_time">
+        <text>Durée d'atténuation de la lumière (s)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_out_time_desc">
+        <text>Temps nécessaire à la lumière de l'anomalie pour disparaître après que l'onde a atteint son rayon maximal.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_fe_integration">
+        <text>Intégration à Fatal Error</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_fe_integration_desc">
+        <text>Active ou désactive l'intégration de l'anomalie IEM avec Fatal Error.</text>
+    </string>
+</string_table>

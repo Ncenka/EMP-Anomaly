@@ -1,0 +1,60 @@
+
+<string_table>
+    <string id="ui_mcm_menu_emp_anomaly">
+        <text>EMP Anomaly</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_enabled">
+        <text>EMP anomaly spawning</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_enabled_desc">
+        <text>Enable or disable EMP anomaly spawning.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_min">
+        <text>Minimum interval between EMPs (game hours)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_min_desc">
+        <text>The shortest in-game interval before the next EMP anomaly can spawn.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_max">
+        <text>Maximum interval between EMPs (game hours)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_max_desc">
+        <text>The longest in-game interval before the next EMP anomaly can spawn. The actual interval is selected randomly between the minimum and maximum values.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_time_effect">
+        <text>EMP effect duration (sec.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_time_effect_desc">
+        <text>Sets how long the effects of the EMP anomaly remain active.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_min_range">
+        <text>Minimum wave radius (m.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_min_range_desc">
+        <text>The starting radius of the expanding EMP wave.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_max_range">
+        <text>Maximum wave radius (m.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_max_range_desc">
+        <text>The maximum distance reached by the EMP wave.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_in_time">
+        <text>Wave expansion time (sec.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_in_time_desc">
+        <text>The time required for the EMP wave to expand from its minimum to its maximum radius.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_out_time">
+        <text>Light fade-out time (sec.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_out_time_desc">
+        <text>The time required for the anomaly's light to fade after the wave has reached its maximum radius.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_fe_integration">
+        <text>Fatal Error integration</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_fe_integration_desc">
+        <text>Enable or disable integration between the EMP anomaly and Fatal Error by Ncenka.</text>
+    </string>
+</string_table>

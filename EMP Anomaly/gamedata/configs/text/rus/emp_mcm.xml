@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+    <string id="ui_mcm_menu_emp_anomaly">
+        <text>ЭМИ-аномалия</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_enabled">
+        <text>Появление ЭМИ</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_enabled_desc">
+        <text>Включает или отключает появление ЭМИ-аномалии.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_min">
+        <text>Минимальный интервал между ЭМИ (игровые часы)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_min_desc">
+        <text>Минимальное игровое время до следующего появления ЭМИ.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_max">
+        <text>Максимальный интервал между ЭМИ (игровые часы)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_interval_max_desc">
+        <text>Максимальное игровое время до следующего появления ЭМИ. Фактический интервал выбирается случайным образом между минимальным и максимальным значениями.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_time_effect">
+        <text>Длительность воздействия ЭМИ (сек.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_time_effect_desc">
+        <text>Определяет, как долго сохраняются эффекты воздействия ЭМИ.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_min_range">
+        <text>Минимальный радиус волны (м.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_min_range_desc">
+        <text>Начальный радиус распространения волны ЭМИ.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_max_range">
+        <text>Максимальный радиус волны (м.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_max_range_desc">
+        <text>Максимальное расстояние, на которое распространяется волна ЭМИ.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_in_time">
+        <text>Время распространения волны (сек.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_in_time_desc">
+        <text>Время, за которое волна ЭМИ расширяется от минимального до максимального радиуса.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_out_time">
+        <text>Время затухания света (сек.)</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_out_time_desc">
+        <text>Время, за которое свет аномалии полностью затухает после достижения волной максимального радиуса.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_fe_integration">
+        <text>Интеграция с Fatal Error</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_fe_integration_desc">
+        <text>Включает или отключает взаимодействие ЭМИ-аномалии с Fatal Error by Ncenka.</text>
+    </string>
+</string_table>
