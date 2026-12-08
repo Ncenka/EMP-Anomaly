@@ -69,4 +69,10 @@
     <string id="ui_mcm_emp_anomaly_affect_underground_desc">
         <text>Якщо ввімкнено, ЕМІ впливає на гравця та вимикає лампи на підземних локаціях.</text>
     </string>
+    <string id="ui_mcm_emp_anomaly_effects_underground">
+        <text>Візуальні та звукові ефекти під землею</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_effects_underground_desc">
+        <text>Якщо вимкнено, у підземних локаціях не відтворюються основний звук ЕМІ, FX і світлова хвиля.</text>
+    </string>
 </string_table>

@@ -43,6 +43,7 @@ local out_time = 500 -- ms, time until anomaly light fully fades away
 local fe_integration = true
 local emp_affect_in_shelter = false
 local emp_affect_underground = true
+local emp_effects_underground = false
 
 function on_mcm_load()
 
@@ -61,6 +62,7 @@ function on_mcm_load()
             {id = "fe_integration", type = "check", val = 1, def = true},
             {id = "affect_in_shelter", type = "check", val = 1, def = false},
             {id = "affect_underground", type = "check", val = 1, def = true},
+            {id = "effects_underground", type = "check", val = 1, def = false},
         }
     }
     
@@ -80,6 +82,7 @@ function on_option_change()
     fe_integration = ui_mcm.get("emp_anomaly/fe_integration")
     emp_affect_in_shelter = ui_mcm.get("emp_anomaly/affect_in_shelter")
     emp_affect_underground = ui_mcm.get("emp_anomaly/affect_underground")
+    emp_effects_underground = ui_mcm.get("emp_anomaly/effects_underground")
 	
 end
 
@@ -89,6 +92,10 @@ end
 
 function invoke(name, time, action)
 	CreateTimeEvent("emp_time_event", name, time, function() action() return true end)
+end
+
+function emp_show_effects()
+    return not GetEvent("underground") or emp_effects_underground
 end
 
 function emp_get_random_spawn_position()
@@ -261,7 +268,7 @@ end
 
 function emp_anomaly_update()
 
-    if not emp_light or not emp_start_time then
+    if not emp_start_time then
         if emp_update_registered then
             UnregisterScriptCallback("actor_on_update", emp_anomaly_update)
             emp_update_registered = false
@@ -355,34 +362,40 @@ function emp_anomaly_update()
 
     end
 
-    if elapsed < in_time then
+    if emp_light then
 
-        emp_light.range = current_range
-        emp_light.color = emp_color_lerp(min_color, max_color, progress)
+        if elapsed < in_time then
 
-    else
+            emp_light.range = current_range
+            emp_light.color = emp_color_lerp(min_color, max_color, progress)
 
-        local fade_progress = 1
+        else
 
-        if out_time > 0 then
-            fade_progress = math.min((elapsed - in_time) / out_time, 1)
+            local fade_progress = 1
+
+            if out_time > 0 then
+                fade_progress = math.min((elapsed - in_time) / out_time, 1)
+            end
+
+            local fade = 1 - fade_progress
+
+            emp_light.range = max_range
+            emp_light.color = emp_color_fade(max_color, fade)
+
         end
 
-        local fade = 1 - fade_progress
-
-        emp_light.range = max_range
-        emp_light.color = emp_color_fade(max_color, fade)
+        emp_light:update()
 
     end
 
-    emp_light:update()
-
     if elapsed >= in_time + out_time then
 
-        emp_light.enabled = false
-        emp_light:update()
+        if emp_light then
+            emp_light.enabled = false
+            emp_light:update()
+            emp_light = nil
+        end
 
-        emp_light = nil
         emp_start_time = nil
         emp_wave_pos = nil
 
@@ -398,6 +411,7 @@ function emp_anomaly_begin(pos)
     if emp_light then
         emp_light.enabled = false
         emp_light:update()
+        emp_light = nil
     end
 
     emp_wave_pos = pos
@@ -407,13 +421,15 @@ function emp_anomaly_begin(pos)
         fatal_error_mcm.ELECTRA_GLITCH_VALUE = 0
     end
 
-    emp_light = script_light()
-    emp_light.range = min_range
-    emp_light.volumetric = true
-    emp_light.color = min_color
-    emp_light.enabled = true
-    emp_light:set_position(pos)
-    emp_light:update()
+   if emp_show_effects() then
+        emp_light = script_light()
+        emp_light.range = min_range
+        emp_light.volumetric = true
+        emp_light.color = min_color
+        emp_light.enabled = true
+        emp_light:set_position(pos)
+        emp_light:update()
+    end
 
     emp_start_time = time_global()
 
@@ -453,16 +469,20 @@ function emp_anomaly_begin(pos)
     end)
 
 
-    invoke("emp_anomaly_sound", invoke_delay + 0.5, function()
+    if emp_show_effects() then
+        invoke("emp_anomaly_sound", invoke_delay + 0.5, function()
             local emp_theme = sound_theme.theme["emp_sound"]
             emp_theme.snd_obj = sound_object(emp_theme.sound[1])
             emp_theme.snd_obj:play_at_pos(db.actor, pos)
-    end)
+        end)
+    end
 
 end
 
 function emp_anomaly_start(pos)
-    emp_fx:play_at_pos(pos)
+    if emp_show_effects() then
+     emp_fx:play_at_pos(pos)
+    end
 
     local emp_initial = sound_theme.theme["emp_initial"]
     emp_initial.snd_obj = sound_object(emp_initial.sound[1])

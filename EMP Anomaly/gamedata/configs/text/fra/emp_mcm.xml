@@ -69,4 +69,10 @@
     <string id="ui_mcm_emp_anomaly_affect_underground_desc">
         <text>Si cette option est activée, l'IEM affecte le joueur et éteint les lampes suspendues dans les zones souterraines.</text>
     </string>
+    <string id="ui_mcm_emp_anomaly_effects_underground">
+        <text>Effets visuels et sonores dans les zones souterraines</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_effects_underground_desc">
+        <text>Si cette option est désactivée, le son principal de l'IEM, les FX et l'onde lumineuse sont supprimés dans les zones souterraines.</text>
+    </string>
 </string_table>

@@ -69,4 +69,10 @@
     <string id="ui_mcm_emp_anomaly_affect_underground_desc">
         <text>When enabled, the EMP anomaly affects the player and disables lamps on underground levels.</text>
     </string>
+    <string id="ui_mcm_emp_anomaly_effects_underground">
+        <text>Visual and sound effects underground</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_effects_underground_desc">
+        <text>When disabled, the main EMP sound and effects are suppressed in underground locations.</text>
+    </string>
 </string_table>
