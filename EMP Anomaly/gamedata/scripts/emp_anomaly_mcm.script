@@ -611,6 +611,8 @@ end
 
 function on_game_start()
 
+    AddScriptCallback("on_emp_anomaly_wave_hit")
+
     RegisterScriptCallback("save_state", emp_save_state)
     RegisterScriptCallback("load_state", emp_load_state)
 
