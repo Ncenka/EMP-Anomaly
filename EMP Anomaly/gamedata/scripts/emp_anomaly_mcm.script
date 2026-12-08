@@ -1,3 +1,5 @@
+AddScriptCallback("on_emp_anomaly_wave_hit")
+
 local emp_light
 local emp_start_time
 local emp_update_registered = false
@@ -610,8 +612,6 @@ function emp_load_state(m_data)
 end
 
 function on_game_start()
-
-    AddScriptCallback("on_emp_anomaly_wave_hit")
 
     RegisterScriptCallback("save_state", emp_save_state)
     RegisterScriptCallback("load_state", emp_load_state)
