@@ -299,6 +299,7 @@ function emp_anomaly_update()
 
             if current_range >= distance then
 
+                SendScriptCallback("on_emp_anomaly_wave_hit")
                 emp_wave_passed = true
                 emp_wave_pass_time = time_global()
 
