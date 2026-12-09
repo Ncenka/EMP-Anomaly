@@ -586,7 +586,7 @@ end
 
 function debug_spawn_emp(dik)
 
-    if true and dik == DIK_keys.DIK_O then
+    if false and dik == DIK_keys.DIK_O then
         emp_anomaly_start(emp_get_random_spawn_position())
     end
 
