@@ -7,25 +7,25 @@
         <text>Apparition des IEM</text>
     </string>
     <string id="ui_mcm_emp_anomaly_enabled_desc">
-        <text>Active ou dÃ©sactive l'apparition de l'anomalie IEM.</text>
+        <text>Active ou désactive l'apparition de l'anomalie IEM.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_interval_min">
         <text>Intervalle minimal entre deux IEM (heures de jeu)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_interval_min_desc">
-        <text>DurÃ©e minimale en jeu avant l'apparition de la prochaine anomalie IEM.</text>
+        <text>Durée minimale en jeu avant l'apparition de la prochaine anomalie IEM.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_interval_max">
         <text>Intervalle maximal entre deux IEM (heures de jeu)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_interval_max_desc">
-        <text>DurÃ©e maximale en jeu avant l'apparition de la prochaine anomalie IEM. L'intervalle rÃ©el est choisi alÃ©atoirement entre les valeurs minimale et maximale.</text>
+        <text>Durée maximale en jeu avant l'apparition de la prochaine anomalie IEM. L'intervalle réel est choisi aléatoirement entre les valeurs minimale et maximale.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_time_effect">
-        <text>DurÃ©e de l'effet IEM (s)</text>
+        <text>Durée de l'effet IEM (s)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_time_effect_desc">
-        <text>DÃ©finit la durÃ©e pendant laquelle les effets de l'anomalie IEM restent actifs.</text>
+        <text>Définit la durée pendant laquelle les effets de l'anomalie IEM restent actifs.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_min_range">
         <text>Rayon minimal de l'onde (m)</text>
@@ -40,39 +40,51 @@
         <text>Distance maximale atteinte par l'onde IEM.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_in_time">
-        <text>DurÃ©e de propagation de l'onde (s)</text>
+        <text>Durée de propagation de l'onde (s)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_in_time_desc">
-        <text>Temps nÃ©cessaire Ã  l'onde IEM pour passer de son rayon minimal Ã  son rayon maximal.</text>
+        <text>Temps nécessaire à l'onde IEM pour passer de son rayon minimal à son rayon maximal.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_out_time">
-        <text>DurÃ©e d'attÃ©nuation de la lumiÃ¨re (s)</text>
+        <text>Durée d'atténuation de la lumière (s)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_out_time_desc">
-        <text>Temps nÃ©cessaire Ã  la lumiÃ¨re de l'anomalie pour disparaÃ®tre aprÃ¨s que l'onde a atteint son rayon maximal.</text>
+        <text>Temps nécessaire à la lumière de l'anomalie pour disparaître après que l'onde a atteint son rayon maximal.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_fe_integration">
-        <text>IntÃ©gration Ã  Fatal Error</text>
+        <text>Intégration à Fatal Error</text>
     </string>
     <string id="ui_mcm_emp_anomaly_fe_integration_desc">
-        <text>Active ou dÃ©sactive l'intÃ©gration de l'anomalie IEM avec Fatal Error.</text>
+        <text>Active ou désactive l'intégration de l'anomalie IEM avec Fatal Error.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_affect_in_shelter">
         <text>Affecter le joueur dans les abris</text>
     </string>
     <string id="ui_mcm_emp_anomaly_affect_in_shelter_desc">
-        <text>Si cette option est activÃ©e, l'IEM dÃ©sactive les appareils du joueur mÃªme lorsqu'il se trouve dans un abri sÃ©curisÃ©.</text>
+        <text>Si cette option est activée, l'IEM désactive les appareils du joueur même lorsqu'il se trouve dans un abri sécurisé.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_affect_underground">
         <text>Affecter les zones souterraines</text>
     </string>
     <string id="ui_mcm_emp_anomaly_affect_underground_desc">
-        <text>Si cette option est activÃ©e, l'IEM affecte le joueur et Ã©teint les lampes suspendues dans les zones souterraines.</text>
+        <text>Si cette option est activée, l'IEM affecte le joueur et éteint les lampes suspendues dans les zones souterraines.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_effects_underground">
         <text>Effets visuels et sonores dans les zones souterraines</text>
     </string>
     <string id="ui_mcm_emp_anomaly_effects_underground_desc">
-        <text>Si cette option est dÃ©sactivÃ©e, le son principal de l'IEM, les FX et l'onde lumineuse sont supprimÃ©s dans les zones souterraines.</text>
+        <text>Si cette option est désactivée, le son principal de l'IEM, les FX et l'onde lumineuse sont supprimés dans les zones souterraines.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_main">
+        <text>Volume du son principal de l'IEM</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_main_desc">
+        <text>Règle le volume du son principal de l'IEM, joué lorsque l'onde atteint le joueur.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_initial">
+        <text>Volume du son initial de l'IEM</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_initial_desc">
+        <text>Règle le volume du son initial joué lors de l'apparition de l'anomalie IEM.</text>
     </string>
 </string_table>

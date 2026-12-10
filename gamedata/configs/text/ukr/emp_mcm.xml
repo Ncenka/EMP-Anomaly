@@ -1,78 +1,90 @@
 <?xml version="1.0" encoding="windows-1251" ?>
 <string_table>
     <string id="ui_mcm_menu_emp_anomaly">
-        <text>Р•РњР†-Р°РЅРѕРјР°Р»С–СЏ</text>
+        <text>ЕМІ-аномалія</text>
     </string>
     <string id="ui_mcm_emp_anomaly_enabled">
-        <text>РџРѕСЏРІР° Р•РњР†</text>
+        <text>Поява ЕМІ</text>
     </string>
     <string id="ui_mcm_emp_anomaly_enabled_desc">
-        <text>Р’РјРёРєР°С” Р°Р±Рѕ РІРёРјРёРєР°С” РїРѕСЏРІСѓ Р•РњР†-Р°РЅРѕРјР°Р»С–С—.</text>
+        <text>Вмикає або вимикає появу ЕМІ-аномалії.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_interval_min">
-        <text>РњС–РЅС–РјР°Р»СЊРЅРёР№ С–РЅС‚РµСЂРІР°Р» РјС–Р¶ Р•РњР† (С–РіСЂРѕРІС– РіРѕРґРёРЅРё)</text>
+        <text>Мінімальний інтервал між ЕМІ (ігрові години)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_interval_min_desc">
-        <text>РњС–РЅС–РјР°Р»СЊРЅРёР№ С–РіСЂРѕРІРёР№ С‡Р°СЃ РґРѕ РЅР°СЃС‚СѓРїРЅРѕС— РїРѕСЏРІРё Р•РњР†.</text>
+        <text>Мінімальний ігровий час до наступної появи ЕМІ.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_interval_max">
-        <text>РњР°РєСЃРёРјР°Р»СЊРЅРёР№ С–РЅС‚РµСЂРІР°Р» РјС–Р¶ Р•РњР† (С–РіСЂРѕРІС– РіРѕРґРёРЅРё)</text>
+        <text>Максимальний інтервал між ЕМІ (ігрові години)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_interval_max_desc">
-        <text>РњР°РєСЃРёРјР°Р»СЊРЅРёР№ С–РіСЂРѕРІРёР№ С‡Р°СЃ РґРѕ РЅР°СЃС‚СѓРїРЅРѕС— РїРѕСЏРІРё Р•РњР†. Р¤Р°РєС‚РёС‡РЅРёР№ С–РЅС‚РµСЂРІР°Р» РІРёРїР°РґРєРѕРІРѕ РѕР±РёСЂР°С”С‚СЊСЃСЏ РјС–Р¶ РјС–РЅС–РјР°Р»СЊРЅРёРј С– РјР°РєСЃРёРјР°Р»СЊРЅРёРј Р·РЅР°С‡РµРЅРЅСЏРјРё.</text>
+        <text>Максимальний ігровий час до наступної появи ЕМІ. Фактичний інтервал випадково обирається між мінімальним і максимальним значеннями.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_time_effect">
-        <text>РўСЂРёРІР°Р»С–СЃС‚СЊ РґС–С— Р•РњР† (СЃРµРє.)</text>
+        <text>Тривалість дії ЕМІ (сек.)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_time_effect_desc">
-        <text>Р’РёР·РЅР°С‡Р°С”, СЏРє РґРѕРІРіРѕ Р·Р±РµСЂС–РіР°СЋС‚СЊСЃСЏ РµС„РµРєС‚Рё РІРїР»РёРІСѓ Р•РњР†.</text>
+        <text>Визначає, як довго зберігаються ефекти впливу ЕМІ.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_min_range">
-        <text>РњС–РЅС–РјР°Р»СЊРЅРёР№ СЂР°РґС–СѓСЃ С…РІРёР»С– (Рј)</text>
+        <text>Мінімальний радіус хвилі (м)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_min_range_desc">
-        <text>РџРѕС‡Р°С‚РєРѕРІРёР№ СЂР°РґС–СѓСЃ РїРѕС€РёСЂРµРЅРЅСЏ С…РІРёР»С– Р•РњР†.</text>
+        <text>Початковий радіус поширення хвилі ЕМІ.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_max_range">
-        <text>РњР°РєСЃРёРјР°Р»СЊРЅРёР№ СЂР°РґС–СѓСЃ С…РІРёР»С– (Рј)</text>
+        <text>Максимальний радіус хвилі (м)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_max_range_desc">
-        <text>РњР°РєСЃРёРјР°Р»СЊРЅР° РІС–РґСЃС‚Р°РЅСЊ, РЅР° СЏРєСѓ РїРѕС€РёСЂСЋС”С‚СЊСЃСЏ С…РІРёР»СЏ Р•РњР†.</text>
+        <text>Максимальна відстань, на яку поширюється хвиля ЕМІ.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_in_time">
-        <text>Р§Р°СЃ РїРѕС€РёСЂРµРЅРЅСЏ С…РІРёР»С– (СЃРµРє.)</text>
+        <text>Час поширення хвилі (сек.)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_in_time_desc">
-        <text>Р§Р°СЃ, Р·Р° СЏРєРёР№ С…РІРёР»СЏ Р•РњР† СЂРѕР·С€РёСЂСЋС”С‚СЊСЃСЏ РІС–Рґ РјС–РЅС–РјР°Р»СЊРЅРѕРіРѕ РґРѕ РјР°РєСЃРёРјР°Р»СЊРЅРѕРіРѕ СЂР°РґС–СѓСЃР°.</text>
+        <text>Час, за який хвиля ЕМІ розширюється від мінімального до максимального радіуса.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_out_time">
-        <text>Р§Р°СЃ Р·РіР°СЃР°РЅРЅСЏ СЃРІС–С‚Р»Р° (СЃРµРє.)</text>
+        <text>Час згасання світла (сек.)</text>
     </string>
     <string id="ui_mcm_emp_anomaly_out_time_desc">
-        <text>Р§Р°СЃ, Р·Р° СЏРєРёР№ СЃРІС–С‚Р»Рѕ Р°РЅРѕРјР°Р»С–С— РїРѕРІРЅС–СЃС‚СЋ Р·РіР°СЃР°С” РїС–СЃР»СЏ РґРѕСЃСЏРіРЅРµРЅРЅСЏ С…РІРёР»РµСЋ РјР°РєСЃРёРјР°Р»СЊРЅРѕРіРѕ СЂР°РґС–СѓСЃР°.</text>
+        <text>Час, за який світло аномалії повністю згасає після досягнення хвилею максимального радіуса.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_fe_integration">
-        <text>Р†РЅС‚РµРіСЂР°С†С–СЏ Р· Fatal Error</text>
+        <text>Інтеграція з Fatal Error</text>
     </string>
     <string id="ui_mcm_emp_anomaly_fe_integration_desc">
-        <text>Р’РјРёРєР°С” Р°Р±Рѕ РІРёРјРёРєР°С” РІР·Р°С”РјРѕРґС–СЋ Р•РњР†-Р°РЅРѕРјР°Р»С–С— Р· Fatal Error.</text>
+        <text>Вмикає або вимикає взаємодію ЕМІ-аномалії з Fatal Error.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_affect_in_shelter">
-        <text>Р’РїР»РёРІ Р•РњР† РЅР° РіСЂР°РІС†СЏ РІ СѓРєСЂРёС‚С‚С–</text>
+        <text>Вплив ЕМІ на гравця в укритті</text>
     </string>
     <string id="ui_mcm_emp_anomaly_affect_in_shelter_desc">
-        <text>РЇРєС‰Рѕ РІРІС–РјРєРЅРµРЅРѕ, Р•РњР† РІРёРјРёРєР°С” РїСЂРёСЃС‚СЂРѕС— РіСЂР°РІС†СЏ РЅР°РІС–С‚СЊ СѓСЃРµСЂРµРґРёРЅС– Р±РµР·РїРµС‡РЅРѕРіРѕ СѓРєСЂРёС‚С‚СЏ.</text>
+        <text>Якщо ввімкнено, ЕМІ вимикає пристрої гравця навіть усередині безпечного укриття.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_affect_underground">
-        <text>Р’РїР»РёРІ Р•РњР† РЅР° РїС–РґР·РµРјРЅС– Р»РѕРєР°С†С–С—</text>
+        <text>Вплив ЕМІ на підземні локації</text>
     </string>
     <string id="ui_mcm_emp_anomaly_affect_underground_desc">
-        <text>РЇРєС‰Рѕ РІРІС–РјРєРЅРµРЅРѕ, Р•РњР† РІРїР»РёРІР°С” РЅР° РіСЂР°РІС†СЏ С‚Р° РІРёРјРёРєР°С” Р»Р°РјРїРё РЅР° РїС–РґР·РµРјРЅРёС… Р»РѕРєР°С†С–СЏС….</text>
+        <text>Якщо ввімкнено, ЕМІ впливає на гравця та вимикає лампи на підземних локаціях.</text>
     </string>
     <string id="ui_mcm_emp_anomaly_effects_underground">
-        <text>Р’С–Р·СѓР°Р»СЊРЅС– С‚Р° Р·РІСѓРєРѕРІС– РµС„РµРєС‚Рё РїС–Рґ Р·РµРјР»РµСЋ</text>
+        <text>Візуальні та звукові ефекти під землею</text>
     </string>
     <string id="ui_mcm_emp_anomaly_effects_underground_desc">
-        <text>РЇРєС‰Рѕ РІРёРјРєРЅРµРЅРѕ, Сѓ РїС–РґР·РµРјРЅРёС… Р»РѕРєР°С†С–СЏС… РЅРµ РІС–РґС‚РІРѕСЂСЋСЋС‚СЊСЃСЏ РѕСЃРЅРѕРІРЅРёР№ Р·РІСѓРє Р•РњР†, FX С– СЃРІС–С‚Р»РѕРІР° С…РІРёР»СЏ.</text>
+        <text>Якщо вимкнено, у підземних локаціях не відтворюються основний звук ЕМІ, FX і світлова хвиля.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_main">
+        <text>Гучність основного звуку ЕМІ</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_main_desc">
+        <text>Регулює гучність основного звуку ЕМІ, який відтворюється, коли хвиля досягає гравця.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_initial">
+        <text>Гучність початкового звуку ЕМІ</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_initial_desc">
+        <text>Регулює гучність початкового звуку, що відтворюється під час появи ЕМІ-аномалії.</text>
     </string>
 </string_table>

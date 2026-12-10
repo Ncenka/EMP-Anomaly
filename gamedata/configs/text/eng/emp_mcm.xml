@@ -1,4 +1,3 @@
-
 <string_table>
     <string id="ui_mcm_menu_emp_anomaly">
         <text>EMP Anomaly</text>
@@ -74,5 +73,17 @@
     </string>
     <string id="ui_mcm_emp_anomaly_effects_underground_desc">
         <text>When disabled, the main EMP sound and effects are suppressed in underground locations.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_main">
+        <text>Main EMP sound volume</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_main_desc">
+        <text>Controls the volume of the main EMP sound when the wave reaches the player.</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_initial">
+        <text>Initial EMP sound volume</text>
+    </string>
+    <string id="ui_mcm_emp_anomaly_volume_initial_desc">
+        <text>Controls the volume of the initial sound when the EMP anomaly appears.</text>
     </string>
 </string_table>
